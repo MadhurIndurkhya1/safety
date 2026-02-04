@@ -1,0 +1,33 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+
+#map {
+  height: 100%;
+}
+
+#controls {
+  position: absolute;
+  z-index: 1000;
+  background: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 6px;
+}
+
+#controls input {
+  width: 200px;
+  padding: 6px;
+  margin: 4px 0;
+}
+
+#controls button {
+  padding: 6px;
+}
+
+#score {
+  margin-top: 6px;
+  font-weight: bold;
+}
